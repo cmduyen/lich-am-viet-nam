@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 88" width="760" height="88" role="img" aria-label="cmduyeen — lich-am-viet-nam">
+  <style>
+    .bg { fill: #F6F4F0; stroke: #DDD5CA; }
+    .title { fill: #302D2A; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 20px; font-weight: 700; }
+    .sub { fill: #5E5850; font-family: ui-rounded, system-ui, -apple-system, sans-serif; font-size: 13px; }
+    .dot { fill: #9E525E; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #191817; stroke: #34302C; }
+      .title { fill: #DDD8CE; }
+      .sub { fill: #9E978E; }
+      .dot { fill: #D99CA5; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="758" height="86" rx="10" stroke-width="1" />
+  <circle class="dot" cx="28" cy="34" r="5" />
+  <text class="title" x="44" y="40">cmduyeen. / lich-am-viet-nam</text>
+  <text class="sub" x="44" y="63">Lịch Âm Việt Nam (.ics) · Chuẩn GMT+7 · Tối giản &amp; Miễn phí</text>
+</svg>
