@@ -2,18 +2,18 @@
 
 [Tiếng Việt](README.md) · [English](README.en.md)
 
-[![Update Lunar Calendars](https://github.com/cmduyeen/lich-am-viet-nam/actions/workflows/main.yml/badge.svg)](https://github.com/cmduyeen/lich-am-viet-nam/actions/workflows/main.yml)
+[![Update Lunar Calendars](https://github.com/cmduyen/lich-am-viet-nam/actions/workflows/main.yml/badge.svg)](https://github.com/cmduyen/lich-am-viet-nam/actions/workflows/main.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/cmduyeen)
 
 ![Lịch âm Việt Nam](assets/lunar-calendar-cover.png)
 
-[![~/cmduyeen — lich-am-viet-nam](assets/dewhua-banner.svg)](https://cmduyeen.github.io/lich-am-viet-nam/)
+[![~/cmduyen — lich-am-viet-nam](assets/dewhua-banner.svg)](https://cmduyen.github.io/lich-am-viet-nam/)
 
-**Lịch âm Việt Nam miễn phí (.ics)** theo múi giờ chuẩn Việt Nam (**GMT+7 / UTC+7**), hỗ trợ song ngữ **tiếng Việt và tiếng Anh**. **Không cần cài thêm app hay phần mềm bên thứ ba** — bạn có thể dùng **[Web Studio tùy chỉnh lịch trực tuyến](https://cmduyeen.github.io/lich-am-viet-nam/)** (thêm ngày giỗ, sinh nhật âm lịch, chọn ngày Mùng 1/Rằm, tra cứu Âm ↔ Dương và xuất `.ics` ngay trên trình duyệt) hoặc sao chép **1 đường link `.ics`** dán vào **Google Calendar, Apple Calendar, Outlook** để tự động cập nhật hằng năm.
+**Lịch âm Việt Nam miễn phí (.ics)** theo múi giờ chuẩn Việt Nam (**GMT+7 / UTC+7**), hỗ trợ song ngữ **tiếng Việt và tiếng Anh**. **Không cần cài thêm app hay phần mềm bên thứ ba** — bạn có thể dùng **[Web Studio tùy chỉnh lịch trực tuyến](https://cmduyen.github.io/lich-am-viet-nam/)** (thêm ngày giỗ, sinh nhật âm lịch, chọn ngày Mùng 1/Rằm, tra cứu Âm ↔ Dương và xuất `.ics` ngay trên trình duyệt) hoặc sao chép **1 đường link `.ics`** dán vào **Google Calendar, Apple Calendar, Outlook** để tự động cập nhật hằng năm.
 
-> 🌐 **Dùng ngay trên trình duyệt:** **[cmduyeen.github.io/lich-am-viet-nam](https://cmduyeen.github.io/lich-am-viet-nam/)** · Khám phá thêm tại **[Blog & Tools](https://cmduyeen.github.io/tools/)** · ☕ **[Mời mình 1 ly cà phê](https://ko-fi.com/cmduyeen)**
+> 🌐 **Dùng ngay trên trình duyệt:** **[cmduyen.github.io/lich-am-viet-nam](https://cmduyen.github.io/lich-am-viet-nam/)** · Khám phá thêm tại **[Blog & Tools](https://cmduyen.github.io/tools/)** · ☕ **[Mời mình 1 ly cà phê](https://ko-fi.com/cmduyeen)**
 
 ## Mục lục
 
@@ -27,7 +27,7 @@
 
 ## Tùy chỉnh lịch âm trực tuyến (Web Studio)
 
-Truy cập **[Lịch Âm Việt Nam Studio](https://cmduyeen.github.io/lich-am-viet-nam/)** để cá nhân hóa lịch âm ngay trên trình duyệt mà không cần cài Python:
+Truy cập **[Lịch Âm Việt Nam Studio](https://cmduyen.github.io/lich-am-viet-nam/)** để cá nhân hóa lịch âm ngay trên trình duyệt mà không cần cài Python:
 
 - **Chọn mức độ hiển thị:** Chỉ ngày lễ lớn, Ngày lễ + Mùng 1 & Rằm, hoặc đầy đủ tất cả các ngày âm lịch.
 - **Thêm ngày riêng của bạn:** Thêm ngày giỗ, sinh nhật âm lịch, kỷ niệm cá nhân lặp lại hằng năm.
@@ -42,22 +42,22 @@ Bạn **không cần tải file, không cần cài Python hay ứng dụng lịc
 
 * Tiếng Việt:
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_latest.ics
 ```
 * Tiếng Anh (English):
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_en_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_en_latest.ics
 ```
 
 **Tối giản (Chỉ ngày lễ Âm/Dương lịch, Tết, Mùng 1 & Rằm)**
 
 * Tiếng Việt:
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_minimal_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_minimal_latest.ics
 ```
 * Tiếng Anh (English):
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_en_minimal_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_en_minimal_latest.ics
 ```
 
 > **Lưu ý:** Chỉ nên đăng ký **một ngôn ngữ** để tránh hiển thị trùng hai sự kiện mỗi ngày. Hãy dùng tính năng **Thêm lịch từ URL / Đăng ký lịch (Subscribe)** thay vì tải tệp `.ics` về nhập thủ công, vì nhập tệp tĩnh sẽ không tự cập nhật khi sang năm mới.
@@ -151,11 +151,11 @@ Do chênh lệch múi giờ giữa Việt Nam (**UTC+7**) và Trung Quốc (**UT
 Không. Lịch hiển thị các ngày âm lịch và 27 dịp lễ/kỷ niệm chuẩn. Lịch nghỉ bù hoặc hoán đổi ngày làm việc phụ thuộc thông báo hằng năm của cơ quan nhà nước.
 
 **4. Tôi muốn đóng góp hoặc báo lỗi thì làm thế nào?**  
-Hãy mở [Issue](https://github.com/cmduyeen/lich-am-viet-nam/issues) hoặc gửi Pull Request. Nếu thấy hữu ích, đừng quên tặng repo một **Star ⭐** nhé!
+Hãy mở [Issue](https://github.com/cmduyen/lich-am-viet-nam/issues) hoặc gửi Pull Request. Nếu thấy hữu ích, đừng quên tặng repo một **Star ⭐** nhé!
 
 ## Đóng góp (Contributors)
 
-- [@cmduyeen](https://github.com/cmduyeen) — Khởi tạo & phát triển dự án
+- [@cmduyen](https://github.com/cmduyen) — Khởi tạo & phát triển dự án
 - [@DevSecNinja](https://github.com/DevSecNinja) — Đề xuất và góp ý hoàn thiện bản tiếng Anh & feed tối giản
 
 ## Ủng hộ dự án ☕
@@ -164,4 +164,4 @@ Dự án hoàn toàn miễn phí và mã nguồn mở. Nếu lịch âm giúp í
 
 ---
 
-[MIT License](LICENSE) · Phát triển bởi [cmduyeen](https://github.com/cmduyeen)
+[MIT License](LICENSE) · Phát triển bởi [cmduyen](https://github.com/cmduyen)

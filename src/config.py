@@ -22,7 +22,7 @@ PRODID = '-//VietLunarCalendar//Vietnamese Lunar Calendar//VI'
 CALENDAR_VERSION = '2.0'
 
 # Existing subscriptions remain hosted in the original GitHub repository.
-PUBLIC_FEED_BASE_URL = 'https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/'
+PUBLIC_FEED_BASE_URL = 'https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/'
 
 
 def resolve_year_range(current_year, start_year=None, end_year=None, last_year=9998):

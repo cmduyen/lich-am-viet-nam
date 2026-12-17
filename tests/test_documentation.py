@@ -5,7 +5,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = 'https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/'
+BASE = 'https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/'
 
 
 class DocumentationTests(unittest.TestCase):

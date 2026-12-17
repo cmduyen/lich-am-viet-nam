@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cmduyeen.github.io/lich-am-viet-nam/sitemap.xml
+Sitemap: https://cmduyen.github.io/lich-am-viet-nam/sitemap.xml

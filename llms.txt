@@ -2,12 +2,12 @@
 
 > Free, open-source Vietnamese lunar calendar (.ics) in GMT+7 (UTC+7), available in Vietnamese and English for Google Calendar, Apple Calendar, and Microsoft Outlook.
 
-- [Web Studio (Browser Customizer)](https://cmduyeen.github.io/lich-am-viet-nam/)
+- [Web Studio (Browser Customizer)](https://cmduyen.github.io/lich-am-viet-nam/)
 - [Vietnamese guide](README.md)
 - [English guide](README.en.md)
 - [Public feeds](docs/FEEDS.md)
 - [Holiday catalog](docs/HOLIDAYS.md)
-- [Blog & Tools](https://cmduyeen.github.io/tools/)
+- [Blog & Tools](https://cmduyen.github.io/tools/)
 
 ## Subscription Feeds (.ics)
 - Vietnamese Daily (all lunar dates + holidays): `output/viet_lunar_latest.ics`

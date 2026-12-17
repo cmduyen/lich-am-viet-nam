@@ -2,18 +2,18 @@
 
 [Tiếng Việt](README.md) · [English](README.en.md)
 
-[![Update Lunar Calendars](https://github.com/cmduyeen/lich-am-viet-nam/actions/workflows/main.yml/badge.svg)](https://github.com/cmduyeen/lich-am-viet-nam/actions/workflows/main.yml)
+[![Update Lunar Calendars](https://github.com/cmduyen/lich-am-viet-nam/actions/workflows/main.yml/badge.svg)](https://github.com/cmduyen/lich-am-viet-nam/actions/workflows/main.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/cmduyeen)
 
 ![Vietnamese lunar calendar](assets/lunar-calendar-cover.png)
 
-[![~/cmduyeen — lich-am-viet-nam](assets/dewhua-banner.svg)](https://cmduyeen.github.io/lich-am-viet-nam/)
+[![~/cmduyen — lich-am-viet-nam](assets/dewhua-banner.svg)](https://cmduyen.github.io/lich-am-viet-nam/)
 
-A **free, open-source Vietnamese Lunar Calendar (.ics)** calculated in **GMT+7 (UTC+7)** and available in **Vietnamese or English**. **No extra apps or third-party software required** — use the **[interactive Web Studio](https://cmduyeen.github.io/lich-am-viet-nam/)** to customize holidays, lunar birthdays, and personal events in your browser, or paste **one `.ics` URL** directly into **Google Calendar, Apple Calendar, or Microsoft Outlook** for automatic yearly updates.
+A **free, open-source Vietnamese Lunar Calendar (.ics)** calculated in **GMT+7 (UTC+7)** and available in **Vietnamese or English**. **No extra apps or third-party software required** — use the **[interactive Web Studio](https://cmduyen.github.io/lich-am-viet-nam/)** to customize holidays, lunar birthdays, and personal events in your browser, or paste **one `.ics` URL** directly into **Google Calendar, Apple Calendar, or Microsoft Outlook** for automatic yearly updates.
 
-> 🌐 **Try Web Studio:** **[cmduyeen.github.io/lich-am-viet-nam](https://cmduyeen.github.io/lich-am-viet-nam/)** · More tools at **[Blog & Tools](https://cmduyeen.github.io/en/tools/)** · ☕ **[Buy me a coffee](https://ko-fi.com/cmduyeen)**
+> 🌐 **Try Web Studio:** **[cmduyen.github.io/lich-am-viet-nam](https://cmduyen.github.io/lich-am-viet-nam/)** · More tools at **[Blog & Tools](https://cmduyen.github.io/en/tools/)** · ☕ **[Buy me a coffee](https://ko-fi.com/cmduyeen)**
 
 ## Table of Contents
 
@@ -27,7 +27,7 @@ A **free, open-source Vietnamese Lunar Calendar (.ics)** calculated in **GMT+7 (
 
 ## Customize Online (Web Studio)
 
-Open **[Vietnamese Lunar Calendar Studio](https://cmduyeen.github.io/lich-am-viet-nam/)** in your browser without installing Python:
+Open **[Vietnamese Lunar Calendar Studio](https://cmduyen.github.io/lich-am-viet-nam/)** in your browser without installing Python:
 
 - **Choose your detail level:** Major festivals only, Festivals + New Moon & Full Moon (1st & 15th), or full daily lunar dates.
 - **Add personal events:** Add lunar birthdays, family anniversaries, or custom solar/lunar reminders.
@@ -42,22 +42,22 @@ You **don't need to download any files, install Python, or use third-party calen
 
 * Vietnamese:
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_latest.ics
 ```
 * English:
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_en_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_en_latest.ics
 ```
 
 **Minimal Feed (Lunar & Solar Holidays, Lunar New Year, 1st & 15th only)**
 
 * Vietnamese:
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_minimal_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_minimal_latest.ics
 ```
 * English:
 ```text
-https://raw.githubusercontent.com/cmduyeen/lich-am-viet-nam/main/output/viet_lunar_en_minimal_latest.ics
+https://raw.githubusercontent.com/cmduyen/lich-am-viet-nam/main/output/viet_lunar_en_minimal_latest.ics
 ```
 
 > **Note:** Subscribe to **one language only** to avoid duplicate daily events. Always use **Add calendar from URL / Subscribe** rather than downloading and importing a static `.ics` file, as imported snapshots will not receive automatic yearly updates.
@@ -151,11 +151,11 @@ Because of the 1-hour timezone difference between Vietnam (**UTC+7**) and China 
 No. It lists lunar dates and 27 standard observances. Statutory leave swaps and extended Tet holiday schedules depend on annual government announcements.
 
 **4. How can I report an issue or contribute?**  
-Feel free to open an [Issue](https://github.com/cmduyeen/lich-am-viet-nam/issues) or submit a Pull Request. If you find this project helpful, please consider giving it a **Star ⭐**!
+Feel free to open an [Issue](https://github.com/cmduyen/lich-am-viet-nam/issues) or submit a Pull Request. If you find this project helpful, please consider giving it a **Star ⭐**!
 
 ## Contributors
 
-- [@cmduyeen](https://github.com/cmduyeen) — Creator & Maintainer
+- [@cmduyen](https://github.com/cmduyen) — Creator & Maintainer
 - [@DevSecNinja](https://github.com/DevSecNinja) — Suggested and helped shape the English & minimal subscription feeds
 
 ## Support the Project ☕
@@ -164,4 +164,4 @@ This project is completely free and open-source. If it helps you or your family 
 
 ---
 
-[MIT License](LICENSE) · Maintained by [cmduyeen](https://github.com/cmduyeen)
+[MIT License](LICENSE) · Maintained by [cmduyen](https://github.com/cmduyen)
