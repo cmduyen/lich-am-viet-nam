@@ -8,7 +8,7 @@ from icalendar import Calendar, Event
 from .calendar_options import select_holidays
 from .colors import add_event_color
 from .config import CALENDAR_DESCRIPTION, CALENDAR_VERSION, PRODID, TIMEZONE
-from .ics import write_calendar
+from .ics import write_calendar, resolve_dtstamp
 from .lunar_converter import to_lunar
 
 
@@ -115,7 +115,7 @@ class LunarCalendarGenerator:
         title = 'Lịch Việt Nam · VI' if self.language == 'vi' else 'Vietnam Calendar · EN'
         cal = self._make_calendar(title)
         current, end = date(start_year, 1, 1), date(end_year, 12, 31)
-        stamp = datetime.now(timezone.utc)
+        stamp = resolve_dtstamp(default_year=start_year)
         while current <= end:
             cal.add_component(_build_event_for_day(
                 current, to_lunar(current), stamp, self.language, self.holidays

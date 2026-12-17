@@ -11,6 +11,18 @@ from icalendar import Calendar, Event
 _REVISION_FIELDS={'DTSTAMP','LAST-MODIFIED','SEQUENCE','CREATED'}
 
 
+def resolve_dtstamp(default_year=None, fallback_now=False):
+    """Return a deterministic UTC DTSTAMP from SOURCE_DATE_EPOCH or default_year."""
+    epoch = os.environ.get('SOURCE_DATE_EPOCH', '').strip()
+    if epoch:
+        return datetime.fromtimestamp(int(epoch), tz=timezone.utc).replace(microsecond=0)
+    if default_year is not None:
+        return datetime(int(default_year), 1, 1, 0, 0, 0, tzinfo=timezone.utc)
+    if fallback_now:
+        return datetime.now(timezone.utc).replace(microsecond=0)
+    return datetime(2026, 1, 1, 0, 0, 0, tzinfo=timezone.utc)
+
+
 def _fingerprint(event):
     value=Event()
     for key,prop in event.items():
@@ -26,7 +38,7 @@ def reconcile(calendar, previous=None):
     if previous and Path(previous).exists():
         old=Calendar.from_ical(Path(previous).read_bytes())
         prior={str(e['uid']):e for e in old.walk('VEVENT')}
-    now=datetime.now(timezone.utc).replace(microsecond=0)
+    now=resolve_dtstamp(fallback_now=True)
     for event in result.walk('VEVENT'):
         old=prior.get(str(event['uid']))
         if old is None: continue

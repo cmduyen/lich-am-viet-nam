@@ -3,6 +3,7 @@
 # ============================================================
 from __future__ import annotations
 from .colors import add_event_color
+from .ics import resolve_dtstamp
 
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -268,7 +269,7 @@ class LunarCalendarGenerator:
     ) -> None:
         """Duyệt qua từng ngày trong khoảng thời gian và thêm sự kiện vào Calendar."""
         current = start
-        dtstamp = datetime.now(timezone.utc)
+        dtstamp = resolve_dtstamp(default_year=start.year)
         while current <= end:
             lunar = to_lunar(current)
             event = _build_event_for_day(current, lunar, dtstamp, options)

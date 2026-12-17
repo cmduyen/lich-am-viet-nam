@@ -51,7 +51,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      contents: write
+      contents: read
+    outputs:
+      run: ${{ steps.work.outputs.run }}
     env:
       CUSTOM_CONFIG: ${{ inputs.custom_config || vars.CUSTOM_CONFIG }}
       PYTHONUTF8: '1'
@@ -130,25 +132,42 @@ jobs:
           path: tests/e2e/artifacts/
           retention-days: 3
       - name: Upload candidate feeds for review
-        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && steps.work.outputs.run == 'true')
+        if: steps.work.outputs.run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: lunar-calendar-candidates
           path: |
             output/viet_lunar_latest.ics
             output/viet_lunar_en_latest.ics
+            output/viet_lunar_minimal_latest.ics
+            output/viet_lunar_en_minimal_latest.ics
             output/index.json
             output/.build-state.json
           include-hidden-files: true
           retention-days: 3
+
+  publish:
+    needs: verify-and-build
+    if: needs.verify-and-build.outputs.run == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PUBLISH_LUNAR_FEEDS == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: lunar-calendar-candidates
+          path: output/
       - name: Publish reviewed feeds only when different
-        if: steps.work.outputs.run == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PUBLISH_LUNAR_FEEDS == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          python -m src.publication --stage
+          git add -f output/viet_lunar_latest.ics output/viet_lunar_en_latest.ics output/viet_lunar_minimal_latest.ics output/viet_lunar_en_minimal_latest.ics output/index.json output/.build-state.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update reviewed lunar calendar feeds"
             auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
