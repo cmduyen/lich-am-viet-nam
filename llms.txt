@@ -1,18 +1,18 @@
-# Vietnamese Lunar Calendar (Lịch Âm Việt Nam)
+# Lịch Âm Việt Nam (.ics) — Chuẩn GMT+7
 
-> Free, open-source Vietnamese lunar calendar (.ics) in GMT+7 (UTC+7), available in Vietnamese and English for Google Calendar, Apple Calendar, and Microsoft Outlook.
+> Lịch Âm Việt Nam miễn phí (.ics) tính theo múi giờ chuẩn Việt Nam (GMT+7 / UTC+7) dành cho Google Calendar, Apple Calendar và Microsoft Outlook. Hỗ trợ tra cứu ngày Âm ↔ Dương, thêm ngày giỗ/sinh nhật âm lịch và đăng ký lịch tự động cập nhật hằng năm.
 
-- [Web Studio (Browser Customizer)](https://cmduyen.github.io/lich-am-viet-nam/)
-- [Vietnamese guide](README.md)
+- [Công cụ trực tuyến (Web Tool tại cmduyeen.tech)](https://cmduyeen.tech/tools/lich-am/)
+- [Hướng dẫn tiếng Việt](README.md)
 - [English guide](README.en.md)
-- [Public feeds](docs/FEEDS.md)
-- [Holiday catalog](docs/HOLIDAYS.md)
-- [Blog & Tools](https://cmduyeen.tech/tools/)
+- [Danh sách link đăng ký (.ics)](docs/FEEDS.md)
+- [Danh mục 27 ngày lễ](docs/HOLIDAYS.md)
+- [Blog & Công cụ khác](https://cmduyeen.tech/tools/)
 
-## Subscription Feeds (.ics)
-- Vietnamese Daily (all lunar dates + holidays): `output/viet_lunar_latest.ics`
-- English Daily (all lunar dates + holidays): `output/viet_lunar_en_latest.ics`
-- Vietnamese Minimal (holidays, Tet, 1st & 15th only): `output/viet_lunar_minimal_latest.ics`
-- English Minimal (holidays, Tet, 1st & 15th only): `output/viet_lunar_en_minimal_latest.ics`
+## Link đăng ký lịch tự động (.ics)
+- Tiếng Việt — Đầy đủ 365 ngày âm lịch + ngày lễ: `output/viet_lunar_latest.ics`
+- Tiếng Việt — Tối giản (chỉ ngày lễ, Tết, Mùng 1 & Rằm): `output/viet_lunar_minimal_latest.ics`
+- English — Full Daily: `output/viet_lunar_en_latest.ics`
+- English — Minimal: `output/viet_lunar_en_minimal_latest.ics`
 
-All feeds cover the current year and next year in UTC+7. Personal dates stay in ignored local files. Observances are not statutory leave schedules. No web server or AI runtime is required.
+Dữ liệu luôn phủ năm hiện tại và năm kế tiếp theo chuẩn UTC+7 (1900–2099), hoàn toàn miễn phí và mã nguồn mở (MIT).

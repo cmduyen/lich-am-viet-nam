@@ -9,11 +9,11 @@
 
 ![Lịch âm Việt Nam](assets/lunar-calendar-cover.png)
 
-[![~/cmduyen — lich-am-viet-nam](assets/dewhua-banner.svg)](https://cmduyen.github.io/lich-am-viet-nam/)
+[![~/cmduyen — lich-am-viet-nam](assets/dewhua-banner.svg)](https://cmduyeen.tech/tools/lich-am/)
 
-**Lịch âm Việt Nam miễn phí (.ics)** theo múi giờ chuẩn Việt Nam (**GMT+7 / UTC+7**), hỗ trợ song ngữ **tiếng Việt và tiếng Anh**. **Không cần cài thêm app hay phần mềm bên thứ ba** — bạn có thể dùng **[Web Studio tùy chỉnh lịch trực tuyến](https://cmduyen.github.io/lich-am-viet-nam/)** (thêm ngày giỗ, sinh nhật âm lịch, chọn ngày Mùng 1/Rằm, tra cứu Âm ↔ Dương và xuất `.ics` ngay trên trình duyệt) hoặc sao chép **1 đường link `.ics`** dán vào **Google Calendar, Apple Calendar, Outlook** để tự động cập nhật hằng năm.
+**Lịch âm Việt Nam miễn phí (.ics)** theo múi giờ chuẩn Việt Nam (**GMT+7 / UTC+7**), hỗ trợ song ngữ **tiếng Việt và tiếng Anh**. **Không cần cài thêm app hay phần mềm bên thứ ba** — bạn có thể dùng **[Web Tool Lịch Âm Việt Nam tại cmduyeen.tech](https://cmduyeen.tech/tools/lich-am/)** (tra cứu Âm ↔ Dương, thêm ngày giỗ, sinh nhật âm lịch, chọn ngày Mùng 1/Rằm và xuất `.ics` ngay trên trình duyệt) hoặc sao chép **1 đường link `.ics`** dán vào **Google Calendar, Apple Calendar, Outlook** để tự động cập nhật hằng năm.
 
-> 🌐 **Dùng ngay trên trình duyệt:** **[cmduyen.github.io/lich-am-viet-nam](https://cmduyen.github.io/lich-am-viet-nam/)** · Khám phá thêm tại **[Blog & Tools](https://cmduyeen.tech/tools/)** · ☕ **[Mời mình 1 ly cà phê](https://ko-fi.com/cmduyeen)**
+> 🌐 **Mở Web Tool ngay:** **[cmduyeen.tech/tools/lich-am](https://cmduyeen.tech/tools/lich-am/)** · Khám phá thêm tại **[Blog & Công cụ](https://cmduyeen.tech/tools/)** · ☕ **[Mời mình 1 ly cà phê](https://ko-fi.com/cmduyeen)**
 
 ## Mục lục
 
@@ -27,7 +27,7 @@
 
 ## Tùy chỉnh lịch âm trực tuyến (Web Studio)
 
-Truy cập **[Lịch Âm Việt Nam Studio](https://cmduyen.github.io/lich-am-viet-nam/)** để cá nhân hóa lịch âm ngay trên trình duyệt mà không cần cài Python:
+Truy cập **[Công cụ Lịch Âm Việt Nam trên cmduyeen.tech](https://cmduyeen.tech/tools/lich-am/)** để cá nhân hóa lịch âm ngay trên trình duyệt mà không cần cài Python:
 
 - **Chọn mức độ hiển thị:** Chỉ ngày lễ lớn, Ngày lễ + Mùng 1 & Rằm, hoặc đầy đủ tất cả các ngày âm lịch.
 - **Thêm ngày riêng của bạn:** Thêm ngày giỗ, sinh nhật âm lịch, kỷ niệm cá nhân lặp lại hằng năm.
