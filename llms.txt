@@ -7,7 +7,7 @@
 - [English guide](README.en.md)
 - [Public feeds](docs/FEEDS.md)
 - [Holiday catalog](docs/HOLIDAYS.md)
-- [Blog & Tools](https://cmduyen.github.io/tools/)
+- [Blog & Tools](https://cmduyeen.tech/tools/)
 
 ## Subscription Feeds (.ics)
 - Vietnamese Daily (all lunar dates + holidays): `output/viet_lunar_latest.ics`
